@@ -84,21 +84,14 @@ Presented *"Digital Safety for Older Adults with Google Gemini"*, sharing the te
 ---
 
 
-## 📈 GitHub Stats
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=carolyn-aviz&show_icons=true&theme=tokyonight&hide_border=true"
-  alt="Carolyn's GitHub Stats"
-  height="170"
-/>
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=carolyn-aviz&theme=github_dark)
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolyn-aviz&layout=compact&theme=tokyonight&hide_border=true"
-  alt="Most Used Languages"
-  height="170"
-/>
+![GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carolyn-aviz&theme=github_dark)
 
 </div>
 
