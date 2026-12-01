@@ -1,96 +1,131 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="200" height="200">
-</p>
 
-<h1 align="center">✨ Oi, eu sou a Carolyn Aviz ✨</h1>
-<h3 align="center">Engenheira Tech de Axé | Dev & Maker | Mãe do Luis Felipe 🌻</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/carolyn-aviz"><img src="https://img.shields.io/github/followers/carolyn-aviz?label=Follow&style=social" alt="GitHub followers"></a>
+# Hey there! I'm Carolyn Aviz 👋🏽
+
+### Computer Engineering | Backend Development | Data & AI
+
+🌿 **Rooted in the Amazon. Driven by curiosity. Building with purpose.**
+
   <a href="https://www.linkedin.com/in/carolyn-aviz/"><img src="https://img.shields.io/badge/-carolyn--aviz-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
----
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/carolynaviz.enginner)
 
-## 🌍 Sobre Mim
-Sou **estudante de Engenharia da Computação** pela Universidade Federal do Pará, **técnica em Desenvolvimento de Sistemas** pelo IFSULDEMINAS e apaixonada por transformar ideias em soluções com impacto social, cultural e tecnológico.
-
-✨ Integro tecnologia com a espiritualidade da **Umbanda**, buscando sempre unir inovação com ancestralidade.  
-👩🏽‍💻 Curto resolver problemas com código, criar sistemas úteis e aprender tudo o que posso sobre **IA**, **redes** e **automações**.  
-🎓 Também sou  **maker**, amante de **xadrez** e **física** — especialmente **astrofísica**.  
-💫 Ah, e sou filha de **Iansã de Balé** com **Oxóssi** — trago o vento da mudança e a sabedoria da floresta no meu caminhar.
+</div>
 
 ---
 
-## 🚀 Atualmente
-- 👩🏽‍💼 No **Banco da Amazônia**, desenvolvendo soluções para **controle interno de equipamentos**.
-- 🔄 **Automatizando processos contábeis** com **Python** e **Google Workspace APIs**.
-- 🤖 **Participando de bootcamps** de **IA** e **Python** pela DIO.
-- 🌱 **Aprendendo Flutter**, **Dart**, **React**, **Django** e **DevOps**.
+## 👩🏽‍💻 About Me
+
+I'm a **Computer Engineering undergraduate at the Federal University of Pará (UFPA)** and a Software Development Technician.
+
+Currently, I'm a **Technology Intern at Telefônica Brasil**, working with Python automation, data reporting, operational processes, and internal technology solutions.
+
+My interests lie at the intersection of **Software Engineering, Backend Development, Data, and Artificial Intelligence**.
+
+I'm passionate about building meaningful solutions, exploring emerging technologies, and using software to create positive social impact.
+
+- 🎓 Computer Engineering @ UFPA
+- 💼 Technology Intern @ Telefônica Brasil
+- 🐍 Focused on Python, Backend & AI
+- 📊 Interested in Data Engineering and Graph Databases
+- 🌎 Based in Belém, Brazilian Amazon
+- 🚀 Exploring opportunities to grow internationally
 
 ---
 
-## ⚙️ Tecnologias & Ferramentas
+## 🚀 Featured Project
 
-- **Linguagens**: Python, Java, C#, JavaScript  
-- **Frameworks**: Django, React.js, Spring Boot  
-- **Ferramentas**: Git, Docker, AWS, SQL, Google Workspace API  
+### 🛡️ Digital Safety for Older Adults with Google Gemini
 
----
+An AI-powered chatbot designed to help older adults navigate the digital world more safely.
 
-## 🧠 Projetos com Propósito
+The project integrates **Google Gemini API**, a Python backend built with **FastAPI**, and retrieval-based techniques to provide contextual guidance.
 
-### ♻️ **Filamento PET para Impressora 3D**
-Transformei **garrafas PET** em **filamento** para imprimir peças de **xadrez**, promovendo a **sustentabilidade** e o pensamento maker.
+**Technologies:**
+`Python` `FastAPI` `Google Gemini API` `RAG` `REST API`
 
-### 🏥 **Sistema Hospitalar Integrado**
-Atuei na **interface** entre **TI** e hospital, garantindo **eficiência** na implementação do sistema **MVHospitalar**.
+🔗 [Explore the Repository](https://github.com/carolyn-aviz/tcc-chatbot-idosos)
 
-### 📊 **Automação em Escritório Contábil**
-Projeto de **integração com APIs do Google** para automatizar tarefas manuais e otimizar o tempo de uma equipe contábil.
+🎤 **DevFest Belém 2026 — Speaker**
+
+Presented *"Digital Safety for Older Adults with Google Gemini"*, sharing the technical development and social purpose behind the project.
 
 ---
 
-## 👩🏽‍💼 Experiência Profissional
+## 🛠️ Tech Stack
 
-**Fundação Pública Hospital de Clínicas Gaspar Vianna**  
-- Redes, banco de dados, manutenção e suporte técnico.  
-- Experiência com o sistema **MVHospitalar**.
+### Languages
 
-**Banco da Amazônia**  
-- Desenvolvimento de **sistema de controle de equipamentos** com login por rede e anexos de termos.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Backend & AI
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6B46C1?style=flat-square)
+
+### Databases & Tools
+
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+### Currently Learning
+
+`Docker` · `Cloud Computing` · `Software Architecture` · `AI Engineering`
 
 ---
 
-## 📜 Certificações e Conquistas
-- 🏆 **Campeã de Xadrez Feminino** nos Jogos da Liga das Atléticas da UFPA
-- 🎓 **Técnica em Desenvolvimento de Sistemas** – IFSULDEMINAS
-- 🏅 Participação ativa em **bootcamps** de IA, Python e desenvolvimento web
-
----
 
 ## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=carolyn-aviz&show_icons=true&theme=dracula" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolyn-aviz&layout=compact&theme=dracula" />
-</p>
+<div align="center">
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=carolyn-aviz&show_icons=true&theme=tokyonight&hide_border=true"
+  alt="Carolyn's GitHub Stats"
+  height="170"
+/>
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolyn-aviz&layout=compact&theme=tokyonight&hide_border=true"
+  alt="Most Used Languages"
+  height="170"
+/>
+
+</div>
 
 ---
 
-## 📬 Entre em Contato
+## 🌿 Beyond the Code
 
-- 📧 **Email**: [carolyn.aviz@gmail.com](mailto:carolyn.aviz@gmail.com)  
-- 💼 **LinkedIn**: [Carolyn Aviz](https://www.linkedin.com/in/carolyn-aviz)  
-- 🌐 **Portfólio (em construção)**: *Em breve!*
+I was born and raised in **Belém, Pará, in the Brazilian Amazon**.
+
+My journey in technology is connected to my roots, my community, and my Afro-Brazilian heritage.
+
+I believe that innovation becomes more meaningful when different cultures, perspectives, and experiences are part of the conversation.
+
+Beyond software, I'm passionate about **physics, astronomy, chess, and lifelong learning**.
+
+I carry the Amazon in my roots, technology in my hands, and axé in my journey.
 
 ---
 
-<!-- GIFs -->
-<p align="center">
-  <img src="https://media.giphy.com/media/Q8W79PdVHx0BfE5BMA/giphy.gif" width="200" height="200">
-  <img src="https://media.giphy.com/media/mFpQl8SpGX5YYvQqoT/giphy.gif" width="200" height="200">
-  <img src="https://media.giphy.com/media/Mlkd0GNYnsKNY4V9CD/giphy.gif" width="200" height="200">
-  <img src="https://media.giphy.com/media/Zde6y5ymWc3fW7B7ij/giphy.gif" width="200" height="200">
-</p>
+<div align="center">
+
+### 🌎 Let's Connect!
+
+I'm always open to learning, collaborating, and exchanging ideas about software, data, and artificial intelligence.
+
+**Building technology with purpose, curiosity, and ancestry.**
+
+🌿 **Tech de Axé.** ✨
+
+</div>
